@@ -157,7 +157,7 @@
         </ScrollPane>
 
         <!-- Prawy panel (Mapa) -->
-        <AnchorPane style="-fx-background-color: #90ee90;">
+        <AnchorPane style="-fx-background-color: #6ac443;">
             <HBox alignment="CENTER_LEFT" spacing="8.0" AnchorPane.leftAnchor="360.0" AnchorPane.topAnchor="8.0">
                 <Label text="Samochód:"/>
                 <ComboBox fx:id="cbSamochod" prefWidth="150.0"/>
