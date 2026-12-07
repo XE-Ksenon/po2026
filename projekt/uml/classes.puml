@@ -1,0 +1,42 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+class Dungeon {
+    - numberOfRooms : int
+    - seed : int
+    - rooms : List<Room>
+
+    + generate()
+    + display()
+    + getRoom(id : int) : Room
+}
+
+class Room {
+    -tiles : List<Tile>
+
+    +type : RoomType
+    +xPosition : int
+    +yPosition : int
+    +width : int
+    +height : int
+}
+
+enum RoomType {
+    CORRIDOR
+    CAVERN
+    MINE
+    PRISON
+    TEMPLE
+}
+
+enum Tile {
+    STONE
+    WOOD
+    BRICKS
+}
+
+Dungeon --> Room
+Room --> RoomType
+Room --> Tile
+
+@enduml
