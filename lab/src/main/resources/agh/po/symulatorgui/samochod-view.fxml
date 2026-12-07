@@ -166,9 +166,7 @@
             </HBox>
 
             <ImageView fx:id="ivCar" fitHeight="120" fitWidth="192" pickOnBounds="true" preserveRatio="true">
-                <image>
-                    <Image url="@subaru.png" />
-                </image>
+                <Image url="@subaru.png"/>
             </ImageView>
         </AnchorPane>
     </SplitPane>
