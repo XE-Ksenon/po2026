@@ -1,7 +1,7 @@
 @startuml
 'https://plantuml.com/class-diagram
 
-%kreatywna zmiana juz dzis!
+%kreatywna zmiana juz dzis!!
 
 class Dungeon {
     - numberOfRooms : int
