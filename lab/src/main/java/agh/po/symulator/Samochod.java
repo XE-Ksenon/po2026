@@ -23,4 +23,8 @@ public class Samochod {
         System.out.println(skrzyniaBiegow.aktualnyBieg);
         System.out.println(skrzyniaBiegow.sprzeglo.stanSpzregla);
     }
+
+    public double getAktualnaPredkosc(){
+        return 2.02 * silnik.obroty / skrzyniaBiegow.przelozenia.get(skrzyniaBiegow.aktualnyBieg + 1) / 60.0;
+    }
 }
