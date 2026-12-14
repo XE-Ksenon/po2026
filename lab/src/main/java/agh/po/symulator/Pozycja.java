@@ -9,6 +9,14 @@ public class Pozycja {
         this.y = y;
     }
 
+    public double getX() {
+        return x;
+    }
+
+    public double getY() {
+        return y;
+    }
+
     public void uaktualnijPozycje(double deltaX, double deltaY){
         x += deltaX;
         y += deltaY;

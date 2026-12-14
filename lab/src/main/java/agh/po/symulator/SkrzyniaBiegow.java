@@ -5,7 +5,7 @@ import java.util.List;
 public class SkrzyniaBiegow extends Komponent{
     int aktualnyBieg = 0;
     int iloscBiegow;
-    Sprzeglo sprzeglo = new Sprzeglo();
+    public Sprzeglo sprzeglo = new Sprzeglo("Kevlar++", 10, 1800);
     List<Double> przelozenia;
 
     public SkrzyniaBiegow(int iloscBiegow, List<Double> przelozenia) {
@@ -23,10 +23,13 @@ public class SkrzyniaBiegow extends Komponent{
         return aktualnyBieg;
     }
 
-    public void zwiekszBieg(){
+    public void zwiekszBieg() {
         if(aktualnyBieg + 1 <= iloscBiegow && sprzeglo.stanSpzregla)
         {
             aktualnyBieg++;
+        }
+        else{
+            throw new RuntimeException("Nie można zmienić biegu");
         }
     }
 
@@ -34,6 +37,9 @@ public class SkrzyniaBiegow extends Komponent{
         if(aktualnyBieg - 1 >= 0 && sprzeglo.stanSpzregla)
         {
             aktualnyBieg--;
+        }
+        else{
+            throw new RuntimeException("Nie można zmienić biegu");
         }
     }
 }

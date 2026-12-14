@@ -1,10 +1,17 @@
 package agh.po.symulator;
 
 public class Samochod {
-    Silnik silnik;
-    SkrzyniaBiegow skrzyniaBiegow;
+    public Silnik silnik;
+    public SkrzyniaBiegow skrzyniaBiegow;
+    public Pozycja pozycja = new Pozycja(0, 0);
+    String model;
+    String numerRejestracyjny;
+    int waga;
 
-    public Samochod(Silnik silnik, SkrzyniaBiegow skrzyniaBiegow) {
+    public Samochod(String model, String numerRejestracyjny, int waga, Silnik silnik, SkrzyniaBiegow skrzyniaBiegow) {
+        this.model = model;
+        this.numerRejestracyjny = numerRejestracyjny;
+        this.waga = waga;
         this.silnik = silnik;
         this.skrzyniaBiegow = skrzyniaBiegow;
     }
@@ -24,7 +31,33 @@ public class Samochod {
         System.out.println(skrzyniaBiegow.sprzeglo.stanSpzregla);
     }
 
+    public String getModel() {
+        return model;
+    }
+
+    public String getNumerRejestracyjny() {
+        return numerRejestracyjny;
+    }
+
+    public int getWaga() {
+        return waga;
+    }
+
     public double getAktualnaPredkosc(){
-        return 2.02 * silnik.obroty / skrzyniaBiegow.przelozenia.get(skrzyniaBiegow.aktualnyBieg + 1) / 60.0;
+        double predkosc;
+
+        if(skrzyniaBiegow.aktualnyBieg != 0)
+        {
+            predkosc = 2.02 * silnik.obroty / skrzyniaBiegow.przelozenia.get(skrzyniaBiegow.aktualnyBieg + 1) / 60.0;
+        }
+        else{
+            predkosc = 0;
+        }
+        return predkosc;
+    }
+
+    public String toString()
+    {
+        return model;
     }
 }

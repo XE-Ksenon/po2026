@@ -13,6 +13,18 @@ public class Silnik extends Komponent{
         this.maxObroty = maxObroty;
     }
 
+    public int getObroty() {
+        return obroty;
+    }
+
+    public void zwiekszObroty(){
+        obroty += 500;
+    }
+
+    public void zmnijeszObroty(){
+        obroty -= 500;
+    }
+
     public void uruchom(){
         obroty = 1000;
     }

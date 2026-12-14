@@ -1,11 +1,10 @@
 package agh.po.symulator;
 
-public class Sprzeglo extends Komponent{
-    boolean stanSpzregla = false;
+import java.util.List;
 
-    public void wcisnij(){
-        stanSpzregla = true;
-    }
+public class Sprzeglo extends Komponent{
+
+    boolean stanSpzregla = false;
 
     public Sprzeglo() {
     }
@@ -14,7 +13,15 @@ public class Sprzeglo extends Komponent{
         super(nazwa, waga, cena);
     }
 
+    public boolean getStanSpzregla() {
+        return stanSpzregla;
+    }
+
     public void zwolnij(){
         stanSpzregla = false;
+    }
+
+    public void wcisnij(){
+        stanSpzregla = true;
     }
 }
